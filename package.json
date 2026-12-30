@@ -1,6 +1,6 @@
 {
   "name": "@joescars/onedrive-mcp",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "Read-only MCP server for personal Microsoft OneDrive accounts",
   "license": "MIT",
   "type": "module",

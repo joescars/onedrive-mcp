@@ -65,7 +65,7 @@ intentional. Example:
   "mcpServers": {
     "onedrive": {
       "command": "npx",
-      "args": ["--yes", "@joescars/onedrive-mcp@0.1.2"]
+      "args": ["--yes", "@joescars/onedrive-mcp@0.2.0"]
     }
   }
 }

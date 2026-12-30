@@ -57,7 +57,7 @@ npx --yes --package @joescars/onedrive-mcp@latest onedrive-mcp-setup
 ```
 
 The setup command follows npm's `latest` tag. The MCP client example below
-pins the running server to `0.1.2` so upgrades are intentional.
+pins the running server to `0.2.0` so upgrades are intentional.
 
 The setup command displays Microsoft's device-code sign-in instructions and
 stores the token cache in the stable per-user data directory. You normally
@@ -75,7 +75,7 @@ Use the following stdio configuration in clients that support an
   "mcpServers": {
     "onedrive": {
       "command": "npx",
-      "args": ["--yes", "@joescars/onedrive-mcp@0.1.2"]
+      "args": ["--yes", "@joescars/onedrive-mcp@0.2.0"]
     }
   }
 }
